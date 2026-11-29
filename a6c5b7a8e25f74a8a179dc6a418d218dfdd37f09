@@ -1,13 +1,9 @@
 {
   "checks": {
     "zuul-check:plugins_checks-jenkins": {
-      "state": "NOT_RELEVANT",
-      "message": "Project has no jobs configured",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/55c0f9024f2c461886645891500be388",
-      "started": "2026-11-29T17:39:59Z",
-      "finished": "2026-11-29T17:40:00Z",
+      "state": "NOT_STARTED",
       "created": "2026-11-29T17:39:59Z",
-      "updated": "2026-11-29T17:40:01Z"
+      "updated": "2026-11-29T17:43:13Z"
     }
   }
 }
