@@ -1,12 +1,13 @@
 {
   "checks": {
     "zuul-check:plugins_checks-jenkins": {
-      "state": "SCHEDULED",
-      "message": "Change has been enqueued in check",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/658406,2",
+      "state": "NOT_RELEVANT",
+      "message": "Project has no jobs configured",
+      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/55c0f9024f2c461886645891500be388",
       "started": "2026-11-29T17:39:59Z",
+      "finished": "2026-11-29T17:40:00Z",
       "created": "2026-11-29T17:39:59Z",
-      "updated": "2026-11-29T17:39:59Z"
+      "updated": "2026-11-29T17:40:01Z"
     }
   }
 }
