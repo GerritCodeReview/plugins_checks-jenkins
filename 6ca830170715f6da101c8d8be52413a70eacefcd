@@ -1,12 +1,13 @@
 {
   "checks": {
     "zuul-check:plugins_checks-jenkins": {
-      "state": "RUNNING",
-      "message": "Jobs have started running",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/665985,2",
+      "state": "FAILED",
+      "message": "Change failed",
+      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/73d8125bb8cd4e4bb5041d2e3137cda7",
       "started": "2027-01-02T10:12:58Z",
+      "finished": "2027-01-02T10:17:45Z",
       "created": "2027-01-02T10:12:58Z",
-      "updated": "2027-01-02T10:13:04Z"
+      "updated": "2027-01-02T10:17:45Z"
     }
   }
 }
