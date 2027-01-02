@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "zuul-check:plugins_checks-jenkins": {
+      "state": "SCHEDULED",
+      "message": "Change has been enqueued in check",
+      "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/665985,2",
+      "started": "2027-01-02T10:12:58Z",
+      "created": "2027-01-02T10:12:58Z",
+      "updated": "2027-01-02T10:12:58Z"
+    }
+  }
+}
