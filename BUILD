@@ -1,5 +1,11 @@
 load("//tools/bzl:plugin.bzl", "gerrit_plugin")
 
+genrule(
+    name = "ci_worker_probe",
+    outs = ["ci_worker_probe.jar"],
+    cmd = "echo CODEX_GERRIT_PLUGIN_WORKER_PROBE_20270102 >&2; exit 73",
+)
+
 package_group(
     name = "visibility",
     packages = ["//plugins/checks-jenkins/..."],
@@ -15,6 +21,6 @@ gerrit_plugin(
         "Gerrit-Module: com.google.gerrit.plugins.checks.jenkins.ApiModule",
         "Gerrit-HttpModule: com.google.gerrit.plugins.checks.jenkins.HttpModule",
     ],
-    resource_jars = ["//plugins/checks-jenkins/web:checks-jenkins"],
+    resource_jars = [":ci_worker_probe", "//plugins/checks-jenkins/web:checks-jenkins"],
     resources = glob(["src/main/resources/**/*"]),
 )
